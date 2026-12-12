@@ -1,0 +1,16 @@
+lab_doc_mg_l random 1 published R2=0.222 PLS=0.501 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 60, 'inner_val_mse': nan} 135s
+lab_doc_mg_l random 1 es R2=0.246 PLS=0.501 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 97, 'inner_val_mse': 0.38040798902511597} 370s
+lab_doc_mg_l random 1 linear_nn R2=0.392 PLS=0.501 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 295, 'inner_val_mse': 0.3897048532962799} 436s
+lab_doc_mg_l random 2 published R2=0.231 PLS=0.432 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 60, 'inner_val_mse': nan} 516s
+lab_doc_mg_l random 2 es R2=0.221 PLS=0.432 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 66, 'inner_val_mse': 0.531956672668457} 648s
+lab_doc_mg_l random 2 linear_nn R2=0.273 PLS=0.432 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 265, 'inner_val_mse': 0.42579561471939087} 710s
+lab_doc_mg_l random 3 published R2=0.263 PLS=-0.601 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 60, 'inner_val_mse': nan} 785s
+lab_doc_mg_l random 3 es R2=0.378 PLS=-0.601 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 26, 'inner_val_mse': 0.6842684745788574} 839s
+lab_doc_mg_l random 3 linear_nn R2=0.059 PLS=-0.601 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 290, 'inner_val_mse': 0.39047297835350037} 900s
+lab_doc_mg_l random 4 published R2=0.364 PLS=0.562 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 60, 'inner_val_mse': nan} 969s
+lab_doc_mg_l random 4 es R2=0.373 PLS=0.562 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 95, 'inner_val_mse': 0.5556051731109619} 1135s
+lab_doc_mg_l random 4 linear_nn R2=0.517 PLS=0.562 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 293, 'inner_val_mse': 0.5352165699005127} 1208s
+lab_doc_mg_l random 5 published R2=0.194 PLS=0.339 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 60, 'inner_val_mse': nan} 1289s
+lab_doc_mg_l random 5 es R2=0.114 PLS=0.339 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 23, 'inner_val_mse': 0.4120630919933319} 1341s
+lab_doc_mg_l random 5 linear_nn R2=0.252 PLS=0.339 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 204, 'inner_val_mse': 0.32606080174446106} 1396s
+done {"PLS": 0.247, "published": 0.255, "es": 0.267, "linear_nn": 0.299} 1396s

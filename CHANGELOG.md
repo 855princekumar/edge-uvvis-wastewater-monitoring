@@ -3,6 +3,18 @@
 Results and their interpretation are reported in the manuscript (under review). This log lists code and
 repository changes only.
 
+## Unreleased (2026-12-12): revision for Next Chemical Engineering
+
+### Added
+- `validation/cnn_training_audit.py`: CNN training audit on the published folds (early stopping, random hyperparameter
+  search with early stopping, a position-preserving CNN, a gradient-trained linear layer; three seeds per fold).
+  Outputs and logs in `results/validation_nxcen/`.
+- `figures/fig_blocked_timeseries.py`: out-of-period ammonium predictions under time-blocked cross-validation
+  (PNG and PDF; predictions in `results/validation_nxcen/fig2_blocked_predictions.csv`).
+
+### Changed
+- `simulation/analyse.py` also saves the design-study figure as PDF.
+
 ## Unreleased (2026-10-19)
 
 ### Changed

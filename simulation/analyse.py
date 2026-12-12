@@ -28,7 +28,7 @@ for k, t in enumerate(("no2", "no3", "doc")):
     ax[k].set_xlabel("Raman SNR at 10 mg N/L nitrate"); ax[k].set_title(names[t], fontsize=11)
     if k == 0: ax[k].set_ylabel("Fluorescence-to-signal ratio")
 fig.colorbar(im, ax=ax, label="RMSE reduction of UV-Vis + Raman\nvs UV-Vis alone (%), blocked CV")
-fig.savefig("fig_sim_gain.png", dpi=200)
+fig.savefig("fig_sim_gain.png", dpi=200); fig.savefig("fig_sim_gain.pdf")
 
 # requirement table: lowest SNR with mean gain >= 10 % (acceptance criterion), per rho
 rows = []

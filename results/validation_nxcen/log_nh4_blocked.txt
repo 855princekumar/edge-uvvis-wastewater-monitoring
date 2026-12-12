@@ -1,0 +1,26 @@
+lab_nh4_mg_l blocked 1 published R2=0.177 PLS=0.794 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 60, 'inner_val_mse': nan} 126s
+lab_nh4_mg_l blocked 1 es R2=0.247 PLS=0.794 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 80, 'inner_val_mse': 0.2783254086971283} 331s
+lab_nh4_mg_l blocked 1 es_search R2=0.459 PLS=0.794 {'cfg': {'lr': 0.0003, 'wd': 1e-05, 'dropout': 0.5, 'width': 2, 'batch': 16}, 'epochs': 144, 'inner_val_mse': 0.2056913673877716} 1633s
+lab_nh4_mg_l blocked 1 pos_search R2=0.738 PLS=0.794 {'cfg': {'lr': 0.003, 'wd': 0.001, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 14, 'inner_val_mse': 0.12280580401420593} 1720s
+lab_nh4_mg_l blocked 1 linear_nn R2=0.777 PLS=0.794 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 76, 'inner_val_mse': 0.1255899965763092} 1733s
+lab_nh4_mg_l blocked 2 published R2=0.754 PLS=0.889 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 60, 'inner_val_mse': nan} 1779s
+lab_nh4_mg_l blocked 2 es R2=0.827 PLS=0.889 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 227, 'inner_val_mse': 0.2755216360092163} 2009s
+lab_nh4_mg_l blocked 2 es_search R2=0.795 PLS=0.889 {'cfg': {'lr': 0.0003, 'wd': 1e-05, 'dropout': 0.0, 'width': 2, 'batch': 16}, 'epochs': 215, 'inner_val_mse': 0.2695615291595459} 2784s
+lab_nh4_mg_l blocked 2 pos_search R2=0.899 PLS=0.889 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 16}, 'epochs': 11, 'inner_val_mse': 0.12281784415245056} 2863s
+lab_nh4_mg_l blocked 2 linear_nn R2=0.877 PLS=0.889 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 46, 'inner_val_mse': 0.1860334426164627} 2873s
+lab_nh4_mg_l blocked 3 published R2=0.573 PLS=0.688 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 60, 'inner_val_mse': nan} 2910s
+lab_nh4_mg_l blocked 3 es R2=0.463 PLS=0.688 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 47, 'inner_val_mse': 0.2885593771934509} 2952s
+lab_nh4_mg_l blocked 3 es_search R2=0.581 PLS=0.688 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.5, 'width': 1, 'batch': 32}, 'epochs': 110, 'inner_val_mse': 0.26347029209136963} 3316s
+lab_nh4_mg_l blocked 3 pos_search R2=0.706 PLS=0.688 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 16}, 'epochs': 14, 'inner_val_mse': 0.10629371553659439} 3410s
+lab_nh4_mg_l blocked 3 linear_nn R2=0.692 PLS=0.688 {'cfg': {'lr': 0.003, 'wd': 0.01, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 32, 'inner_val_mse': 0.13450604677200317} 3414s
+lab_nh4_mg_l blocked 4 published R2=0.713 PLS=0.844 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 60, 'inner_val_mse': nan} 3456s
+lab_nh4_mg_l blocked 4 es R2=0.756 PLS=0.844 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 92, 'inner_val_mse': 0.29153361916542053} 3534s
+lab_nh4_mg_l blocked 4 es_search R2=0.764 PLS=0.844 {'cfg': {'lr': 0.0003, 'wd': 1e-05, 'dropout': 0.0, 'width': 2, 'batch': 16}, 'epochs': 138, 'inner_val_mse': 0.21516846120357513} 4226s
+lab_nh4_mg_l blocked 4 pos_search R2=0.844 PLS=0.844 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 16}, 'epochs': 29, 'inner_val_mse': 0.10252565145492554} 4306s
+lab_nh4_mg_l blocked 4 linear_nn R2=0.833 PLS=0.844 {'cfg': {'lr': 0.003, 'wd': 0.0001, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 154, 'inner_val_mse': 0.13065537810325623} 4318s
+lab_nh4_mg_l blocked 5 published R2=0.710 PLS=0.891 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 60, 'inner_val_mse': nan} 4347s
+lab_nh4_mg_l blocked 5 es R2=0.727 PLS=0.891 {'cfg': {'lr': 0.001, 'wd': 0.0001, 'dropout': 0.2, 'width': 1, 'batch': 32}, 'epochs': 89, 'inner_val_mse': 0.19748319685459137} 4416s
+lab_nh4_mg_l blocked 5 es_search R2=0.752 PLS=0.891 {'cfg': {'lr': 0.0003, 'wd': 1e-05, 'dropout': 0.5, 'width': 2, 'batch': 16}, 'epochs': 141, 'inner_val_mse': 0.1587163507938385} 4836s
+lab_nh4_mg_l blocked 5 pos_search R2=0.868 PLS=0.891 {'cfg': {'lr': 0.003, 'wd': 0.001, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 29, 'inner_val_mse': 0.09185844659805298} 4911s
+lab_nh4_mg_l blocked 5 linear_nn R2=0.877 PLS=0.891 {'cfg': {'lr': 0.003, 'wd': 0.01, 'dropout': 0.0, 'width': 1, 'batch': 32}, 'epochs': 38, 'inner_val_mse': 0.12590079009532928} 4916s
+done {"PLS": 0.821, "published": 0.585, "es": 0.604, "es_search": 0.67, "pos_search": 0.811, "linear_nn": 0.811} 4916s
