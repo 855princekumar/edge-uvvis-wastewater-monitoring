@@ -1,0 +1,147 @@
+{
+ "zip_sha256": "1e810853eede8f60737717ee8abe74412efec8e9e6160df7f350654ac82709d9",
+ "channels": 215,
+ "wl_range": [
+  200.0,
+  735.0
+ ],
+ "spectra_rows": 118892,
+ "spectra_valid": 118892,
+ "targets": {
+  "lab_nh4_mg_l": {
+   "n_lab": 526,
+   "n_matched": 510,
+   "span": [
+    "2023-05-09 08:00:00",
+    "2023-10-24 15:30:00"
+   ],
+   "blocked_fold_r2": [
+    0.794,
+    0.889,
+    0.688,
+    0.844,
+    0.891
+   ],
+   "blocked_mean": 0.821,
+   "pooled_r2": 0.844,
+   "pooled_rmse": 4.036
+  },
+  "fig2_csv": {
+   "rows": 510,
+   "timestamps_equal": true,
+   "lab_values_equal": true,
+   "pls_pred_max_abs_diff": 2.611244553918368e-13,
+   "cnn_pooled_r2": 0.653
+  },
+  "lab_po4_mg_l": {
+   "n_lab": 526,
+   "n_matched": 510,
+   "span": [
+    "2023-05-09 08:00:00",
+    "2023-10-24 15:30:00"
+   ],
+   "blocked_fold_r2": [
+    0.641,
+    0.681,
+    0.548,
+    0.551,
+    0.401
+   ],
+   "blocked_mean": 0.564,
+   "pooled_r2": 0.59,
+   "pooled_rmse": 0.627
+  },
+  "lab_doc_mg_l": {
+   "n_lab": 526,
+   "n_matched": 510,
+   "span": [
+    "2023-05-09 08:00:00",
+    "2023-10-24 15:30:00"
+   ],
+   "blocked_fold_r2": [
+    -0.336,
+    0.041,
+    0.138,
+    -2.706,
+    0.254
+   ],
+   "blocked_mean": -0.522,
+   "pooled_r2": -0.038,
+   "pooled_rmse": 52.787
+  }
+ },
+ "audit_pls_folds": {
+  "doc_blocked": {
+   "pls_folds": [
+    -0.336,
+    0.041,
+    0.138,
+    -2.706,
+    0.254
+   ],
+   "n": 510,
+   "n_channels": 215,
+   "summary_mismatches": []
+  },
+  "doc_random": {
+   "pls_folds": [
+    0.501,
+    0.432,
+    -0.601,
+    0.562,
+    0.339
+   ],
+   "n": 510,
+   "n_channels": 215,
+   "summary_mismatches": []
+  },
+  "nh4_blocked": {
+   "pls_folds": [
+    0.794,
+    0.889,
+    0.688,
+    0.844,
+    0.891
+   ],
+   "n": 510,
+   "n_channels": 215,
+   "summary_mismatches": []
+  },
+  "nh4_random": {
+   "pls_folds": [
+    0.875,
+    0.855,
+    0.823,
+    0.846,
+    0.9
+   ],
+   "n": 510,
+   "n_channels": 215,
+   "summary_mismatches": []
+  },
+  "po4_blocked": {
+   "pls_folds": [
+    0.641,
+    0.681,
+    0.548,
+    0.551,
+    0.401
+   ],
+   "n": 510,
+   "n_channels": 215,
+   "summary_mismatches": []
+  },
+  "po4_random": {
+   "pls_folds": [
+    0.672,
+    0.663,
+    0.731,
+    0.57,
+    0.659
+   ],
+   "n": 510,
+   "n_channels": 215,
+   "summary_mismatches": []
+  }
+ }
+}

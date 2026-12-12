@@ -3,9 +3,13 @@
 Results and their interpretation are reported in the manuscript (under review). This log lists code and
 repository changes only.
 
-## Unreleased (2026-12-12): revision for Next Chemical Engineering
+## v1.4.0 (2026-12-12): revision for Next Chemical Engineering
 
 ### Added
+- `validation/independent_raw_check.py`: independent check of the archived outputs against the raw Eawag files
+  (own loader and PLS code; dataset SHA-256, matched sample counts, PLS fold R2 of every audit file, and the
+  timestamps, laboratory values and PLS predictions behind the out-of-period figure). Output in
+  `results/validation_nxcen/independent_raw_check.json`.
 - `validation/cnn_training_audit.py`: CNN training audit on the published folds (early stopping, random hyperparameter
   search with early stopping, a position-preserving CNN, a gradient-trained linear layer; three seeds per fold).
   Outputs and logs in `results/validation_nxcen/`.
